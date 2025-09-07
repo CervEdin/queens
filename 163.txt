@@ -1,0 +1,35 @@
+% Generated FlatZinc statistics:
+%%%mzn-stat: paths=0
+%%%mzn-stat: flatBoolVars=180
+%%%mzn-stat: flatIntVars=200
+%%%mzn-stat: flatBoolConstraints=90
+%%%mzn-stat: flatIntConstraints=372
+%%%mzn-stat: evaluatedHalfReifiedConstraints=180
+%%%mzn-stat: method="satisfy"
+%%%mzn-stat: flatTime=0.0840236
+%%%mzn-stat-end
+🟪👑🟧🟧🟧🟧🟧🟧🟧🟧
+🟪🟪🟧🟧🟧🟧🟧🟧🟧👑
+🟪🟪👑🟧🟧🟧🟧🟧🟧🟧
+👑🟦🟦🟦🟧🟧🟧🟧🟧🟧
+🟩🟦🟦⬛👑🟧🟧🟧🟧🟧
+🟩🟦🟦⬛⬛🟥👑🟧🟧🟧
+🟩🟦🟦⬛🟨🟥🟥🟥👑🟧
+🟩🟩⬜⬜🟨👑🟨🟥🟫🟧
+🟩🟩⬜👑🟨🔲🔲🟥🟫🟧
+🟩🟩⬜⬜⬜🔲🔲👑🟫🟫
+----------
+==========
+%%%mzn-stat: initTime=0.00175731
+%%%mzn-stat: solveTime=0.000838841
+%%%mzn-stat: solutions=1
+%%%mzn-stat: variables=380
+%%%mzn-stat: propagators=462
+%%%mzn-stat: propagations=14201
+%%%mzn-stat: nodes=63
+%%%mzn-stat: failures=31
+%%%mzn-stat: restarts=0
+%%%mzn-stat: peakDepth=10
+%%%mzn-stat-end
+%%%mzn-stat: nSolutions=1
+%%%mzn-stat-end
